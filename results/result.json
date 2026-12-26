@@ -1,0 +1,17 @@
+{
+ "name": "pt4_point_jepa",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "no loss decrease",
+ "metric": "linear probe balanced accuracy (5 KITTI object classes)",
+ "value": 0.9441,
+ "chance": 0.8999,
+ "first10_loss": 0.01796,
+ "last10_loss": 0.04706,
+ "gpu_h": 0.607,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 15:40",
+ "notes": "Point-JEPA (Saito et al. 2024): greedy nearest-neighbour patch order, EMA target encoder (0.995 -> 1), a narrow predictor regresses 4 target blocks from the context (smooth L1); 40000 steps, batch 128, 7569 train objects; peak VRAM 4.2 GiB; seed 777"
+}
